@@ -1,1 +1,1 @@
-powered by lish@csdn.net
+powered by lish@csdn.net copyright atomgit.com
